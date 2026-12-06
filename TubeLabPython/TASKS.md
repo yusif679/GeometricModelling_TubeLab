@@ -56,8 +56,8 @@
 
 ## Phase 6 — Version Control and Deployment
 
-- [ ] Configure the Git repository.
-- [ ] Publish the project source code on GitHub.
-- [ ] Configure the Streamlit Community Cloud environment.
-- [ ] Deploy the web application.
-- [ ] Verify public accessibility and deployed application functionality.
+- [x] Configure the Git repository.
+- [x] Publish the project source code on GitHub.
+- [x] Configure the Streamlit Community Cloud environment.
+- [x] Deploy the web application.
+- [x] Verify public accessibility and deployed application functionality.
