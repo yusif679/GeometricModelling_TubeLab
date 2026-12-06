@@ -1,14 +1,78 @@
-TubeLab — Geometric Modelling II
-Python application for cubic Ball Bézier tubular structures. Run pip install -r requirements.txt then streamlit run app.py. Tests: python -m unittest -v.
+# TubeLab — Parametric 3D Tubular Modelling
 
-Deployment
-Upload all files (including .streamlit if possible) to a GitHub repository. At https://share.streamlit.io select Create app, choose the repository and branch, set app.py as entry point and deploy. Python 3.12 is a suitable choice. No local setup is required for visitors.
+TubeLab is an interactive web application for constructing, visualizing and analyzing hollow three-dimensional tubular geometries using Ball Bézier curves, circular sweep and sphere-envelope methods.
 
-Mathematics
-Bernstein weights blend four centers and radii. Analytic first and second derivatives provide tangents and curvature. Discrete parallel transport uses minimal rotations to maintain perpendicular frames. Sweep rings are perpendicular to the tangent; sphere envelope rings instead satisfy (X-C)·C′ = -RR′, derived by differentiating |X-C|²-R²=0 at fixed X. The envelope requires |R′|<|C′|. Inner radius is R-w; in envelope mode w is a sphere-radius difference, not guaranteed physical normal thickness. Rings are triangulated and joined at ends. Area is summed triangle area; volume is the magnitude of the signed tetrahedral sum. Self-intersections are not globally checked. Four control balls only; no Hermite interpolation or direct dragging.
+Developed as an academic project for the Geometric Modelling II course at the University of Debrecen.
 
-Defense sequence
-Open Presentation and advance five slides. In 3D Modeller choose Straight, hide control balls, rotate to see the bore. Choose Spatial S, turn on rings and frames, edit a control coordinate. Choose Taper and switch Sweep / Sphere envelope. Explain why the contact circle shifts when radius changes. Open Curve Laboratory to show basis weights and radius; Analysis to show curvature and mesh estimates. Export OBJ if requested.
+## Live Application
 
-References (background, not claimed reproductions)
-G. Farin, Curves and Surfaces for CAGD, fifth edition, 2002. R. L. Bishop, There Is More than One Way to Frame a Curve, American Mathematical Monthly 82 (1975), 246–251. Bibliographic details not independently checked in this session.
+[Launch TubeLab](https://tubelab-yusif.streamlit.app/)
+
+## Key Features
+
+- Interactive 3D tubular geometry generation.
+- Parametric control of four control balls.
+- Circular sweep and sphere-envelope construction methods.
+- Adjustable wall thickness and mesh resolution.
+- Parallel transport frames for stable surface construction.
+- Interactive Bézier curve and Bernstein basis visualization.
+- Numerical analysis of curvature, surface area, volume and curve length.
+- OBJ mesh and CSV data export.
+- Integrated academic presentation.
+
+## Technologies
+
+| Technology | Purpose |
+|---|---|
+| Python | Mathematical algorithms and application logic |
+| NumPy | Numerical computations |
+| Streamlit | Interactive web interface |
+| Plotly | Interactive 3D visualization |
+| Git & GitHub | Version control and source code management |
+| Streamlit Community Cloud | Cloud hosting and automated deployment |
+
+## Local Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yusif679/GeometricModelling_TubeLab.git
+cd GeometricModelling_TubeLab/TubeLabPython
+```
+
+Install the required dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Launch the application:
+
+```bash
+python -m streamlit run app.py
+```
+
+## Project Documentation
+
+- [Technical Documentation](TubeLabPython/README.md)
+- [Development Task Tracker](TubeLabPython/TASKS.md)
+- [AI Contribution Statement](TubeLabPython/AI_CONTRIBUTION.md)
+- [Mathematical Implementation](TubeLabPython/geometry.py)
+- [Automated Tests](TubeLabPython/test_geometry.py)
+
+## Deployment
+
+The application is hosted on Streamlit Community Cloud and connected directly to this GitHub repository. Source code updates pushed to the deployment branch are automatically reflected in the hosted application.
+
+## Academic Information
+
+- **Author:** Yusif Mammadov
+- **Institution:** University of Debrecen
+- **Faculty:** Faculty of Informatics
+- **Course:** Geometric Modelling II
+- **Year:** 2026
+- **Development approach:** AI-assisted development
+
+---
+
+Developed for educational purposes, combining computational geometry, mathematical modelling and interactive web technologies.
